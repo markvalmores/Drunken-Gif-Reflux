@@ -1,0 +1,6 @@
+{
+  "name": "Drunken Gif Reflux",
+  "description": "A roguelike Russian-roulette drinking and card-dueling game set in a bar in Hell where your uploaded GIFs become the character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
